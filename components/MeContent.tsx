@@ -43,6 +43,7 @@ export default function MeContent() {
   const t = useT(lang);
   const [hiddenPhotoOpen, setHiddenPhotoOpen] = useState(false);
   const hiddenPhotoDialogRef = useRef<HTMLDialogElement>(null);
+  const hiddenPhotoPointerId = useRef<number | null>(null);
   const commercialYears = new Date().getFullYear() - 2000;
   const lifeDesc = t.me.lifeDesc
     .replace('{livAge}', String(getAge(2009, 2)))
@@ -54,6 +55,40 @@ export default function MeContent() {
     if (hiddenPhotoOpen && dialog && !dialog.open) {
       dialog.showModal();
     }
+  }, [hiddenPhotoOpen]);
+
+  useEffect(() => {
+    const stopPointerHold = (event: PointerEvent) => {
+      if (hiddenPhotoPointerId.current !== event.pointerId) return;
+      hiddenPhotoPointerId.current = null;
+      setHiddenPhotoOpen(false);
+    };
+
+    window.addEventListener('pointerup', stopPointerHold, true);
+    window.addEventListener('pointercancel', stopPointerHold, true);
+    return () => {
+      window.removeEventListener('pointerup', stopPointerHold, true);
+      window.removeEventListener('pointercancel', stopPointerHold, true);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!hiddenPhotoOpen) return;
+
+    const stopHolding = () => {
+      hiddenPhotoPointerId.current = null;
+      setHiddenPhotoOpen(false);
+    };
+    const handleVisibilityChange = () => {
+      if (document.hidden) stopHolding();
+    };
+
+    window.addEventListener('blur', stopHolding);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    return () => {
+      window.removeEventListener('blur', stopHolding);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+    };
   }, [hiddenPhotoOpen]);
 
   return (
@@ -201,7 +236,14 @@ export default function MeContent() {
                 type="button"
                 className="me-latest-hotspot"
                 aria-label={t.me.hiddenPhotoTrigger}
-                onClick={() => setHiddenPhotoOpen(true)}
+                onPointerDown={(event) => {
+                  if (!event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
+                  hiddenPhotoPointerId.current = event.pointerId;
+                  setHiddenPhotoOpen(true);
+                }}
+                onClick={(event) => {
+                  if (event.detail === 0) setHiddenPhotoOpen(true);
+                }}
               />
             </div>
           </AnimateIn>
@@ -213,7 +255,10 @@ export default function MeContent() {
           ref={hiddenPhotoDialogRef}
           className="me-hidden-photo-dialog"
           aria-label={t.me.hiddenPhotoDialogLabel}
-          onClose={() => setHiddenPhotoOpen(false)}
+          onClose={() => {
+            hiddenPhotoPointerId.current = null;
+            setHiddenPhotoOpen(false);
+          }}
           onClick={(event) => {
             if (event.target === event.currentTarget) {
               hiddenPhotoDialogRef.current?.close();
