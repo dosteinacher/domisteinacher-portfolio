@@ -371,6 +371,12 @@ main::before {
   line-height: .94;
 }
 
+@media (min-width: 741px) {
+  .home-hero-copy .home-title {
+    font-size: clamp(40px, 6vw, 96px);
+  }
+}
+
 .home-title-name {
   display: block;
 }
