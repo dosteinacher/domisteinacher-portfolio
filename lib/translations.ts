@@ -50,14 +50,14 @@ const translations = {
       statChampion: 'Swiss Pole Vault Champion',
       adobeTitle: 'Adobe · Transformational Growth & Strategy',
       adobeP1:
-        'I joined Adobe in September 2022. My role is Senior Manager of Transformational Growth & Strategy on the Blackbird team within AEM Engineering. I lead strategic transformation—growth tactics, not technology. I bring 20+ years of commercial leadership into engineering culture. Customer experience. Relationship building. Stakeholder management. All the sales leader skills that help communities thrive.',
+        'I joined Adobe in September 2022. My role is Senior Manager of Transformational Growth & Strategy on the Blackbird team within AEM Engineering. I lead strategic transformation—growth tactics, not technology. I bring {commercialYears}+ years of commercial leadership into engineering culture. Customer experience. Relationship building. Stakeholder management. All the sales leader skills that help communities thrive.',
       adobeP2:
         'Before Adobe, I opened markets across the UK, Eastern Europe, UAE, and APAC. I took Magnolia International from 50 to 300 customers as Chief Commercial Officer. I built global sales teams. I worked with C-level executives, developers, and everyone in between.',
       communityTitle: 'Building Communities That Transform',
       communityP1: 'I build communities that break silos and drive transformation.',
       aiCommunityTitle: 'AI Community of Communities · Adobe Basel',
       aiCommunityP1:
-        "I lead the AI Community of Communities at Adobe Basel. Since July 2024, we've grown from 50 to 900+ members with 100+ regular attendees. We connect AI teams across AEM, AEP, Document Cloud, and Firefly. Our mission is simple: break silos, share openly, learn together, move fast.",
+        "I lead the AI Community of Communities at Adobe Basel. Since July 2024, we've grown from 50 to 2,220 members with 160+ regular attendees. We connect AI teams across AEM, AEP, Document Cloud, and Firefly. Our mission is simple: break silos, share openly, learn together, move fast.",
       aiCommunityP2:
         'What makes this work? Hyper-transparency. Community-led formats. Real use cases over theory. We run weekly Show & Tell sessions, document everything, and share failures openly. No gatekeeping. No top-down mandates. Just engineers solving real problems together.',
       quote:
@@ -72,7 +72,7 @@ const translations = {
       crossfitDesc:
         "Today, I'm deep in Crossfit—training myself and coaching at GO PURE. Helping others find their strength and break through limits.",
       lifeTitle: 'Life in Arlesheim',
-      lifeDesc: 'I live in Arlesheim near Basel with my wife and two kids (Liv, 15; Finn, 17).',
+      lifeDesc: 'I live in Arlesheim near Basel with my wife and two kids (Liv, {livAge}; Finn, {finnAge}).',
       cta: 'Get In Touch',
       education: 'University of Basel',
       degree: 'Master of Arts in Economics (lic. rer. pol)',
@@ -182,14 +182,14 @@ const translations = {
       statChampion: 'Schweizer Stabhochsprung-Champion',
       adobeTitle: 'Adobe · Transformationswachstum & Strategie',
       adobeP1:
-        'Ich bin im September 2022 zu Adobe gestossen. Meine Rolle ist Senior Manager für Transformationswachstum & Strategie im Blackbird-Team innerhalb von AEM Engineering. Ich leite strategische Transformation – Wachstumstaktiken, keine Technologie. Ich bringe über 20 Jahre kommerzielle Führungserfahrung in die Engineering-Kultur ein. Customer Experience. Beziehungsaufbau. Stakeholder-Management. All die Fähigkeiten eines Vertriebsleiters, die Communities zum Erfolg führen.',
+        'Ich bin im September 2022 zu Adobe gestossen. Meine Rolle ist Senior Manager für Transformationswachstum & Strategie im Blackbird-Team innerhalb von AEM Engineering. Ich leite strategische Transformation – Wachstumstaktiken, keine Technologie. Ich bringe über {commercialYears} Jahre kommerzielle Führungserfahrung in die Engineering-Kultur ein. Customer Experience. Beziehungsaufbau. Stakeholder-Management. All die Fähigkeiten eines Vertriebsleiters, die Communities zum Erfolg führen.',
       adobeP2:
         'Vor Adobe habe ich Märkte in Grossbritannien, Osteuropa, den Vereinigten Arabischen Emiraten und dem asiatisch-pazifischen Raum erschlossen. Ich habe Magnolia International als Chief Commercial Officer von 50 auf 300 Kunden geführt. Ich habe globale Vertriebsteams aufgebaut. Ich habe mit C-Level-Führungskräften, Entwicklern und allen dazwischen zusammengearbeitet.',
       communityTitle: 'Communities aufbauen, die transformieren',
       communityP1: 'Ich baue Communities auf, die Silos aufbrechen und Transformation vorantreiben.',
       aiCommunityTitle: 'AI Community of Communities · Adobe Basel',
       aiCommunityP1:
-        'Ich leite die AI Community of Communities bei Adobe Basel. Seit Juli 2024 sind wir von 50 auf über 900 Mitglieder mit über 100 regelmässigen Teilnehmern gewachsen. Wir verbinden KI-Teams in AEM, AEP, Document Cloud und Firefly. Unsere Mission ist einfach: Silos aufbrechen, offen teilen, gemeinsam lernen, schnell handeln.',
+        'Ich leite die AI Community of Communities bei Adobe Basel. Seit Juli 2024 sind wir von 50 auf 2.220 Mitglieder mit über 160 regelmässigen Teilnehmern gewachsen. Wir verbinden KI-Teams in AEM, AEP, Document Cloud und Firefly. Unsere Mission ist einfach: Silos aufbrechen, offen teilen, gemeinsam lernen, schnell handeln.',
       aiCommunityP2:
         'Was macht das möglich? Hyper-Transparenz. Community-geführte Formate. Reale Anwendungsfälle statt Theorie. Wir führen wöchentliche Show-&-Tell-Sessions durch, dokumentieren alles und teilen Misserfolge offen. Kein Gatekeeping. Keine Top-down-Vorgaben. Nur Ingenieure, die gemeinsam echte Probleme lösen.',
       quote:
@@ -204,7 +204,7 @@ const translations = {
       crossfitDesc:
         'Heute bin ich tief im Crossfit – ich trainiere selbst und coache bei GO PURE. Ich helfe anderen, ihre Stärke zu finden und Grenzen zu überwinden.',
       lifeTitle: 'Leben in Arlesheim',
-      lifeDesc: 'Ich lebe in Arlesheim bei Basel mit meiner Frau und zwei Kindern (Liv, 15; Finn, 17).',
+      lifeDesc: 'Ich lebe in Arlesheim bei Basel mit meiner Frau und zwei Kindern (Liv, {livAge}; Finn, {finnAge}).',
       cta: 'Kontakt aufnehmen',
       education: 'Universität Basel',
       degree: 'Master of Arts in Wirtschaftswissenschaften (lic. rer. pol)',
