@@ -80,7 +80,7 @@ const translations = {
         { number: '02', title: 'Professional life' },
       ],
       timelineHeading: 'The path so far',
-      timelineHint: 'Drag or scroll to explore',
+      timelineHint: 'Swipe, drag, or scroll horizontally to explore earlier roles',
       timeline: [
         { year: '2022 — Today', company: 'Adobe', role: 'Senior Manager, Transformational Growth & Strategy' },
         { year: '2021 — 2022', company: 'Netcentric AG', role: 'Director Growth & New Business, EMEA & ROW' },
@@ -276,7 +276,7 @@ const translations = {
         { number: '02', title: 'Berufsleben' },
       ],
       timelineHeading: 'Bisheriger Weg',
-      timelineHint: 'Zum Entdecken ziehen oder scrollen',
+      timelineHint: 'Wische, ziehe oder scrolle horizontal für frühere Stationen',
       timeline: [
         { year: '2022 — heute', company: 'Adobe', role: 'Senior Manager, Transformational Growth & Strategy' },
         { year: '2021 — 2022', company: 'Netcentric AG', role: 'Director Growth & New Business, EMEA & ROW' },

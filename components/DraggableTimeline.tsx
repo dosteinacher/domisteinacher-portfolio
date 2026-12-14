@@ -34,7 +34,9 @@ export default function DraggableTimeline({ items, label, hint }: Props) {
       <div
         ref={trackRef}
         className="career-timeline-track scrollbar-hide"
+        role="region"
         aria-label={label}
+        tabIndex={0}
       >
         {items.map((item) => (
           <article
