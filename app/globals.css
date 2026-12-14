@@ -1241,12 +1241,79 @@ main::before {
   color: var(--ink);
 }
 
+.me-latest-tattoo-wrap {
+  position: relative;
+  width: min(100%, 400px);
+  margin: clamp(24px, 4vw, 48px) auto 0;
+}
+
 .me-latest-tattoo {
   display: block;
-  width: min(100%, 400px);
+  width: 100%;
   height: auto;
-  margin: clamp(24px, 4vw, 48px) auto 0;
   filter: invert(1);
+}
+
+.me-latest-hotspot {
+  position: absolute;
+  top: 87%;
+  left: 50%;
+  width: 44px;
+  height: 36px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.me-latest-hotspot:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.me-hidden-photo-dialog {
+  max-width: min(94vw, 640px);
+  max-height: 94svh;
+  margin: auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+}
+
+.me-hidden-photo-dialog::backdrop {
+  background: rgba(18, 19, 20, .94);
+  backdrop-filter: blur(8px);
+}
+
+.me-hidden-photo-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(86vw, 600px);
+  max-height: 88svh;
+  object-fit: contain;
+}
+
+.me-hidden-photo-close {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .me-stat-tile {
