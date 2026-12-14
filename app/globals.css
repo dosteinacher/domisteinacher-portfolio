@@ -1170,7 +1170,7 @@ main::before {
 
 .career-timeline-entry {
   min-width: 0;
-  flex: 0 0 100%;
+  flex: 0 0 calc(100% - clamp(64px, 10vw, 144px));
   padding: 8px 4px 22px;
   display: grid;
   grid-template-columns: minmax(125px, .7fr) minmax(200px, 1.15fr) minmax(0, 2fr);
@@ -1215,9 +1215,16 @@ main::before {
 
 .career-timeline-hint {
   margin: 16px 0 0;
-  color: var(--muted-dark);
+  color: var(--blue-soft);
   font-family: var(--font-ibm-plex-mono), monospace;
-  font-size: 11px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.career-timeline-hint::after {
+  content: '→';
+  margin-left: .5em;
 }
 
 .me-stats-section {
@@ -1937,7 +1944,8 @@ main::before {
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+.career-timeline-track:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
@@ -2065,7 +2073,7 @@ button:focus-visible {
   }
 
   .career-timeline-entry {
-    flex-basis: 100%;
+    flex-basis: calc(100% - 64px);
     grid-template-columns: minmax(0, 1fr);
     gap: 9px;
   }
