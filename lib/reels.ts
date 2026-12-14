@@ -1,7 +1,7 @@
 import type { MediaReelItem } from '@/components/MediaReel';
 
 export const trainingReel: MediaReelItem[] = [
-  { type: 'video', src: '/videos/reel-pullup.mp4', poster: '/videos/posters/reel-pullup.jpg', caption: 'BMU Complex' },
+  { type: 'video', src: '/videos/reel-pullup.mp4', poster: '/videos/posters/reel-pullup.jpg', caption: 'Ring Muscle Up' },
   { type: 'video', src: '/videos/reel-overhead-press.mp4', poster: '/videos/posters/reel-overhead-press.jpg', caption: 'Alternating DB Snatch' },
   { type: 'video', src: '/videos/reel-handstand-pushup.mp4', poster: '/videos/posters/reel-handstand-pushup.jpg', caption: 'Handstand Push-Ups' },
   { type: 'video', src: '/videos/reel-barbell-jerk.mp4', poster: '/videos/posters/reel-barbell-jerk.jpg', caption: 'DB Thrusters' },
