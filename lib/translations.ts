@@ -131,7 +131,7 @@ const translations = {
       crossfitPeriod: 'GO PURE · Present',
       crossfitDesc:
         "Today, I'm deep in Crossfit—training myself and coaching at GO PURE. Helping others find their strength and break through limits.",
-      lifeTitle: 'Life in Arlesheim',
+      lifeTitle: 'Life',
       lifeDesc: 'I live in Arlesheim near Basel with my wife and two kids (Liv, {livAge}; Finn, {finnAge}).',
       cta: 'Get In Touch',
       education: 'University of Basel',
@@ -327,7 +327,7 @@ const translations = {
       crossfitPeriod: 'GO PURE · Aktuell',
       crossfitDesc:
         'Heute bin ich tief im Crossfit – ich trainiere selbst und coache bei GO PURE. Ich helfe anderen, ihre Stärke zu finden und Grenzen zu überwinden.',
-      lifeTitle: 'Leben in Arlesheim',
+      lifeTitle: 'Leben',
       lifeDesc: 'Ich lebe in Arlesheim bei Basel mit meiner Frau und zwei Kindern (Liv, {livAge}; Finn, {finnAge}).',
       cta: 'Kontakt aufnehmen',
       education: 'Universität Basel',
