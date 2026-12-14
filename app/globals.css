@@ -32,6 +32,21 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+main {
+  isolation: isolate;
+}
+
+main::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url('/images/tattoo-watermark.png') center 55vh / min(76vw, 680px) no-repeat;
+  opacity: .045;
+  filter: invert(1);
+  pointer-events: none;
+}
+
 .site-header {
   position: sticky;
   top: 0;
