@@ -35,9 +35,27 @@ const timeline = [
   { year: '2000 - 2003', company: 'The Fantastic Corporation', role: 'Head of MarCom, Investor Relations & PR' },
 ];
 
+function getAge(birthYear: number, birthMonth: number) {
+  const today = new Date();
+  let age = today.getFullYear() - birthYear;
+
+  if (today.getMonth() + 1 < birthMonth) {
+    age -= 1;
+  }
+
+  return age;
+}
+
 export default function MeContent() {
   const { lang } = useLanguage();
   const t = useT(lang);
+  const livAge = getAge(2009, 2);
+  const finnAge = getAge(2007, 3);
+  const commercialYears = new Date().getFullYear() - 2000;
+  const lifeDesc = t.me.lifeDesc
+    .replace('{livAge}', String(livAge))
+    .replace('{finnAge}', String(finnAge));
+  const adobeP1 = t.me.adobeP1.replace('{commercialYears}', String(commercialYears));
 
   return (
     <main className="min-h-screen bg-charcoal">
@@ -123,12 +141,12 @@ export default function MeContent() {
             <h2 className="text-3xl font-bold text-chalk mb-8 uppercase">{t.me.statsTitle}</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:auto-rows-[9rem]">
               <StatTile
-                value={new Date().getFullYear() - 2000}
+                value={commercialYears}
                 suffix="+"
                 label={t.me.statYears}
                 className="md:col-span-2 md:row-span-2"
               />
-              <StatTile value={900} suffix="+" label={t.me.statCommunity} />
+              <StatTile value={2220} suffix="" label={t.me.statCommunity} />
               <StatTile value={346} suffix="+" label={t.me.statTemplates} />
               <StatTile staticText="50 → 300" label={t.me.statGrowth} className="md:col-span-2" />
               <StatTile staticText="1996" label={t.me.statChampion} className="md:col-span-2" />
@@ -140,7 +158,7 @@ export default function MeContent() {
         <AnimateIn delay={0.05}>
           <section className="mb-16 bg-concrete p-8 rounded-lg border-l-4 border-rust">
             <h2 className="text-3xl font-bold text-chalk mb-6 uppercase">{t.me.adobeTitle}</h2>
-            <p className="text-chalk/80 text-lg leading-relaxed mb-4">{t.me.adobeP1}</p>
+            <p className="text-chalk/80 text-lg leading-relaxed mb-4">{adobeP1}</p>
             <p className="text-chalk/80 text-lg leading-relaxed">{t.me.adobeP2}</p>
           </section>
         </AnimateIn>
@@ -223,7 +241,7 @@ export default function MeContent() {
         <AnimateIn delay={0.05}>
           <section className="bg-concrete p-8 rounded-lg border-l-4 border-rust">
             <h2 className="text-3xl font-bold text-chalk mb-6 uppercase">{t.me.lifeTitle}</h2>
-            <p className="text-chalk/80 text-lg leading-relaxed mb-6">{t.me.lifeDesc}</p>
+            <p className="text-chalk/80 text-lg leading-relaxed mb-6">{lifeDesc}</p>
 
             <MediaReel items={lifeReel} cardAspect="aspect-[3/4]" />
           </section>
