@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useEffect, useRef, useState } from 'react';
 import AnimateIn from '@/components/AnimateIn';
 import DraggableTimeline from '@/components/DraggableTimeline';
 import GrainOverlay from '@/components/GrainOverlay';
@@ -40,11 +41,20 @@ function getAge(birthYear: number, birthMonth: number) {
 export default function MeContent() {
   const { lang } = useLanguage();
   const t = useT(lang);
+  const [hiddenPhotoOpen, setHiddenPhotoOpen] = useState(false);
+  const hiddenPhotoDialogRef = useRef<HTMLDialogElement>(null);
   const commercialYears = new Date().getFullYear() - 2000;
   const lifeDesc = t.me.lifeDesc
     .replace('{livAge}', String(getAge(2009, 2)))
     .replace('{finnAge}', String(getAge(2007, 3)));
   const adobeP1 = t.me.adobeP1.replace('{commercialYears}', String(commercialYears));
+
+  useEffect(() => {
+    const dialog = hiddenPhotoDialogRef.current;
+    if (hiddenPhotoOpen && dialog && !dialog.open) {
+      dialog.showModal();
+    }
+  }, [hiddenPhotoOpen]);
 
   return (
     <main className="me-page">
@@ -179,16 +189,56 @@ export default function MeContent() {
           <AnimateIn className="me-latest-content">
             <p className="me-kicker">{t.me.latestLabel}</p>
             <h2 className="me-section-title">{t.me.latestTitle}</h2>
-            <Image
-              src="/images/tattoo-watermark.png"
-              alt={t.me.latestTattooAlt}
-              width={500}
-              height={500}
-              className="me-latest-tattoo"
-            />
+            <div className="me-latest-tattoo-wrap">
+              <Image
+                src="/images/tattoo-watermark.png"
+                alt={t.me.latestTattooAlt}
+                width={500}
+                height={500}
+                className="me-latest-tattoo"
+              />
+              <button
+                type="button"
+                className="me-latest-hotspot"
+                aria-label={t.me.hiddenPhotoTrigger}
+                onClick={() => setHiddenPhotoOpen(true)}
+              />
+            </div>
           </AnimateIn>
         </div>
       </section>
+
+      {hiddenPhotoOpen && (
+        <dialog
+          ref={hiddenPhotoDialogRef}
+          className="me-hidden-photo-dialog"
+          aria-label={t.me.hiddenPhotoDialogLabel}
+          onClose={() => setHiddenPhotoOpen(false)}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) {
+              hiddenPhotoDialogRef.current?.close();
+            }
+          }}
+        >
+          <button
+            type="button"
+            className="me-hidden-photo-close"
+            aria-label={t.me.hiddenPhotoClose}
+            autoFocus
+            onClick={() => hiddenPhotoDialogRef.current?.close()}
+          >
+            ×
+          </button>
+          <Image
+            src="/images/hidden-photo.jpg"
+            alt={t.me.hiddenPhotoAlt}
+            width={1493}
+            height={2596}
+            className="me-hidden-photo-image"
+            sizes="(max-width: 700px) 86vw, 600px"
+          />
+        </dialog>
+      )}
 
       <section className="me-off-clock-section home-section">
         <div className="home-container">
