@@ -19,7 +19,7 @@ const translations = {
     home: {
       heroKicker: "Hey, I'm Domi — Arlesheim, CH",
       heroLead:
-        'Former Swiss pole vault champion. Now I coach CrossFit at GO PURE, grow an AI community of 2,220 people, and lead transformation at Adobe.',
+        'From clearing bars to clearing blockers: former Swiss pole vault champion, now driving transformational growth and strategy at Adobe and leading our Basel site. Outside work, I coach CrossFit at GO PURE and build an AI community of 2,220 people.',
       heroBlogs: 'Read DomiBlogs →',
       heroMe: 'More about me',
       marqueeItems: [
@@ -207,7 +207,7 @@ const translations = {
     home: {
       heroKicker: 'Hi, Domi, Dome, Niggle, Dominik - Arlesheim/Basel, CH',
       heroLead:
-        "Ehemaliger Schweizer Stabhochsprungmeister. Heute coache ich CrossFit bei GO-PURE, baue eine AI-Community mit 2'220 Mitgliedern auf und leite Transformational Growth und Strategie bei Adobe.",
+        "Vom Überspringen von Latten zum Überspringen von Hürden: ehemaliger Schweizer Stabhochsprung-Meister, heute verantwortlich für Transformational Growth und Strategy bei Adobe und Leiter des Standorts Basel. Neben dem Job coache ich CrossFit bei GO PURE und baue eine AI-Community mit 2'220 Mitgliedern auf.",
       heroBlogs: 'DomiBlogs lesen →',
       heroMe: 'Mehr über mich',
       marqueeItems: [
