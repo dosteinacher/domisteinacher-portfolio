@@ -174,6 +174,22 @@ export default function MeContent() {
         </div>
       </section>
 
+      <section className="me-latest-section home-section">
+        <div className="home-container">
+          <AnimateIn className="me-latest-content">
+            <p className="me-kicker">{t.me.latestLabel}</p>
+            <h2 className="me-section-title">{t.me.latestTitle}</h2>
+            <Image
+              src="/images/tattoo-watermark.png"
+              alt={t.me.latestTattooAlt}
+              width={500}
+              height={500}
+              className="me-latest-tattoo"
+            />
+          </AnimateIn>
+        </div>
+      </section>
+
       <section className="me-off-clock-section home-section">
         <div className="home-container">
           <AnimateIn>
