@@ -92,7 +92,7 @@ function FitnessAppEN() {
         <p className="text-steel text-lg leading-relaxed mb-4">
           I helped him build it. Physically. With my hands. We dragged equipment, installed rigs,
           set up the space. At some point during this process, he looked at me and said:
-          <span className="text-chalk italic"> &ldquo;You should be the coach.&rdquo;</span>
+          <span className="text-charcoal italic"> &ldquo;You should be the coach.&rdquo;</span>
         </p>
         <p className="text-steel text-lg leading-relaxed mb-4">
           So now I was the coach of a basement training box.
@@ -273,7 +273,7 @@ function FitnessAppDE() {
         <p className="text-steel text-lg leading-relaxed mb-4">
           Ich half ihm beim Aufbau. Körperlich. Mit meinen Händen. Wir schleppten Ausrüstung, installierten Gerüste,
           richteten den Raum ein. Irgendwann während dieses Prozesses schaute er mich an und sagte:
-          <span className="text-chalk italic"> «Du solltest der Coach sein.»</span>
+          <span className="text-charcoal italic"> «Du solltest der Coach sein.»</span>
         </p>
         <p className="text-steel text-lg leading-relaxed mb-4">
           Also war ich jetzt der Coach einer Keller-Trainingsbox.

@@ -145,7 +145,8 @@ main::before {
 }
 
 .site-language-toggle .is-selected {
-  color: var(--blue);
+  color: var(--ink);
+  font-weight: 700;
 }
 
 .site-menu-toggle {
@@ -1039,10 +1040,17 @@ main::before {
 }
 
 .me-professional-section .me-chapter-title,
-.me-career-title,
+.me-career-title {
+  color: var(--paper);
+}
+
+.me-professional-section .me-chapter-number {
+  color: var(--blue-soft);
+}
+
 .me-stats-section .me-section-title,
 .me-off-clock-section .me-section-title {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .me-prose,
@@ -1215,6 +1223,30 @@ main::before {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
   gap: 26px 20px;
+}
+
+.me-latest-section {
+  background: var(--paper);
+}
+
+.me-latest-content {
+  text-align: center;
+}
+
+.me-latest-content .me-kicker {
+  color: var(--muted);
+}
+
+.me-latest-content .me-section-title {
+  color: var(--ink);
+}
+
+.me-latest-tattoo {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  margin: clamp(24px, 4vw, 48px) auto 0;
+  filter: invert(1);
 }
 
 .me-stat-tile {
@@ -1604,6 +1636,7 @@ main::before {
 }
 
 .article-body.prose section[class*="bg-rust"] p,
+.article-body.prose section[class*="bg-rust"] h2,
 .article-body.prose section[class*="bg-rust"] strong,
 .article-body.prose section[class*="bg-rust"] a {
   color: var(--paper);
@@ -1614,7 +1647,7 @@ main::before {
   font-weight: 600;
 }
 
-.article-body.prose .bg-concrete {
+.article-body.prose section[class*="bg-concrete"] {
   padding: 22px;
   border: 1px solid var(--line);
   border-top: 3px solid var(--blue);
@@ -1622,12 +1655,16 @@ main::before {
   background: #e8e5dc;
 }
 
+.article-body.prose section[class*="bg-concrete"] h3 {
+  color: var(--blue);
+}
+
 .article-body.prose .bg-concrete > div:first-child {
   color: var(--blue);
   font-family: var(--font-unbounded), sans-serif;
 }
 
-.article-body.prose .bg-concrete p {
+.article-body.prose section[class*="bg-concrete"] p {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.5;
