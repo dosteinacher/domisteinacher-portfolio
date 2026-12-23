@@ -49,10 +49,10 @@ export default function ContactContent() {
               <p className="contact-card-index">01 / {t.contact.emailLabel}</p>
               <h2>{t.contact.emailLabel}</h2>
               <MagneticButton
-                href="mailto:dominik@steinacher-bachmann.ch"
+                href="mailto:dominik@domisteinacher.me"
                 className="contact-email-link"
               >
-                dominik@steinacher-bachmann.ch
+                dominik@domisteinacher.me
               </MagneticButton>
               <MagneticButton
                 href="mailto:nigglus@gmail.com"
@@ -68,8 +68,9 @@ export default function ContactContent() {
               <p className="contact-card-index">02 / {t.contact.addressLabel}</p>
               <h2>{t.contact.addressLabel}</h2>
               <address>
-                Altenmattweg 13<br />
-                4144 Arlesheim<br />
+                Dominik Steinacher<br />
+                Laufenstrasse 7<br />
+                4053 Basel<br />
                 Switzerland
               </address>
             </article>
